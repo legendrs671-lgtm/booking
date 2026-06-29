@@ -1,0 +1,2 @@
+# UNIVERSAL TICKET BOOKING SYSTEM
+A full-stack application that allows users to book various types of tickets — including movie tickets, concert tickets, and railway tickets — through a single unified platform. The system supports core features such as user authentication, event listings, real-time seat selection and payments. Additionally, it includes an admin dashboard for event management and booking analytics.
